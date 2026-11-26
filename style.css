@@ -1,8 +1,10 @@
 /* ===== 1. Colours and fonts (CSS variables) ===== */
 :root {
-  --primary: #0d9488;        /* teal accent */
+  --primary: #0d9488;
+  /* teal accent */
   --primary-dark: #0f766e;
-  --dark: #0f172a;           /* navy text and hero background */
+  --dark: #0f172a;
+  /* navy text and hero background */
   --text: #334155;
   --light: #f1f5f9;
   --white: #ffffff;
@@ -80,7 +82,8 @@ a {
 }
 
 .menu-toggle {
-  display: none;             /* only shown on small screens */
+  display: none;
+  /* only shown on small screens */
   background: none;
   border: none;
   color: var(--white);
@@ -198,7 +201,7 @@ a {
   border-radius: var(--radius);
 }
 
-.facts li + li {
+.facts li+li {
   margin-top: 8px;
 }
 
@@ -235,7 +238,8 @@ a {
 }
 
 .project-card.featured {
-  grid-column: 1 / -1;       /* span the full row */
+  grid-column: 1 / -1;
+  /* span the full row */
   display: grid;
   grid-template-columns: 1.2fr 1fr;
 }
@@ -322,7 +326,8 @@ a {
   }
 
   .nav-links {
-    display: none;             /* hidden until the menu button is tapped */
+    display: none;
+    /* hidden until the menu button is tapped */
     position: absolute;
     top: 64px;
     left: 0;
