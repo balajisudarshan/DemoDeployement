@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya Rao | Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Ananya Rao, B.Tech CSE student and aspiring full-stack developer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Ananya<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Home / Hero ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Ananya Rao</h1>
+        <p class="tagline">B.Tech CSE Student &middot; Aspiring Full-Stack Developer</p>
+        <p class="intro">I build clean, responsive websites and I'm learning to deploy them on the cloud.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <img src="assets/profile.png" alt="Avatar of Ananya Rao" class="profile-img">
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <p>
+          I'm a second-year Computer Science student who enjoys turning ideas into
+          working web pages. I started with HTML and CSS, added JavaScript for
+          interactivity, and now I use Git and GitHub to manage my code and
+          AWS Amplify to put my projects online.
+        </p>
+        <ul class="facts">
+          <li><strong>Education:</strong> B.Tech, Computer Science</li>
+          <li><strong>Focus:</strong> Front-end development</li>
+          <li><strong>Learning:</strong> Cloud deployment on AWS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Technical Skills ===== -->
+    <section id="skills" class="section section-alt">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>HTML5</h3>
+          <p>Semantic, accessible page structure</p>
+        </article>
+        <article class="skill-card">
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid and responsive layouts</p>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>DOM updates, events and form handling</p>
+        </article>
+        <article class="skill-card">
+          <h3>Git &amp; GitHub</h3>
+          <p>Commits, branches, push and pull</p>
+        </article>
+        <article class="skill-card">
+          <h3>Responsive Design</h3>
+          <p>Layouts that work from phone to desktop</p>
+        </article>
+        <article class="skill-card">
+          <h3>AWS Amplify</h3>
+          <p>Git-connected hosting with HTTPS</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <img src="assets/project.png" alt="Screenshot of the Weather Now app">
+          <div class="project-body">
+            <h3>Weather Now</h3>
+            <p>A simple weather dashboard with a clean card layout that adapts to any screen size.</p>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <a href="https://github.com/your-username/weather-now" class="project-link">View code &rarr;</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-body">
+            <h3>Personal Portfolio</h3>
+            <p>This website: built with HTML, CSS and JavaScript, stored on GitHub and hosted on AWS Amplify.</p>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>AWS Amplify</li>
+            </ul>
+            <a href="https://github.com/your-username/my-portfolio" class="project-link">View code &rarr;</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-body">
+            <h3>To-Do List</h3>
+            <p>Add, complete and delete tasks. A small project to practise DOM manipulation.</p>
+            <ul class="tags">
+              <li>JavaScript</li><li>DOM</li>
+            </ul>
+            <a href="https://github.com/your-username/todo-list" class="project-link">View code &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section section-alt">
+      <h2>Contact</h2>
+      <p class="contact-intro">Want to collaborate or just say hi? Send a message or email
+        <a href="mailto:ananya.rao@example.com">ananya.rao@example.com</a>.</p>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formStatus" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Ananya Rao &middot; Hosted on AWS Amplify</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
